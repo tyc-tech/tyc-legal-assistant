@@ -19,7 +19,7 @@
 - 法律风险可视化
 - 营业执照真伪核验
 
-> 律师向的合同审查 / 法律尽调 / 法律研究 3 个 SKILL 放在姐妹仓 [`tyc-vibe-lawyering`](../tyc-vibe-lawyering/)。
+> 律师向的合同审查 / 法律尽调 / 法律研究 3 个 SKILL 放在姐妹仓 [`tyc-vibe-lawyering`](https://github.com/tyc-tech/tyc-vibe-lawyering)。
 
 ---
 
